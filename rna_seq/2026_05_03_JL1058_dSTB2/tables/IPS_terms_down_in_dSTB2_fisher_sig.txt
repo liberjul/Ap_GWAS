@@ -1,0 +1,12 @@
+accession	n	p	p.adj	p.adj.signif	source	description	total	count_all	count_up	count_down	count_not_up	count_not_down
+PF12396	107233	8.720000000000001e-29	1.74e-24	****	Pfam	Protein of unknown function (DUF3659)	16	16	0	16	16	0
+PR00734	107233	1.67e-16	3.33e-12	****	PRINTS	Glycosyl hydrolase family 7 signature	9	9	0	9	9	0
+PF00399	107233	1.65e-15	3.29e-11	****	Pfam	Yeast PIR protein repeat	10	10	0	9	10	1
+PS50256	107233	8.91e-15	1.78e-10	****	ProSiteProfiles	Yeast PIR proteins repeats profile.	11	11	0	9	11	2
+PR00744	107233	5.38e-13	1.07e-8	****	PRINTS	Glycosyl hydrolase family 37 signature	7	7	0	7	7	0
+PR00251	107233	4.71e-8	9.4e-4	***	PRINTS	Bacterial opsin signature	13	13	0	6	13	7
+PR00716	107233	9.78e-8	0.00195	**	PRINTS	M-phase inducer phosphatase signature	4	4	0	4	4	0
+PF12868	107233	9.78e-8	0.00195	**	Pfam	Domain of unknwon function (DUF3824)	4	4	0	4	4	0
+PF10281	107233	4.82e-7	0.00962	**	Pfam	Putative nuclear envelope organisation protein	5	5	0	4	5	1
+PR00081	107233	2.24e-6	0.0447	*	PRINTS	Glucose/ribitol dehydrogenase family signature	609	609	0	29	609	580
+SSF53901	107233	2.35e-6	0.0469	*	SUPERFAMILY	Thiolase-like	35	35	0	7	35	28

@@ -1,0 +1,2282 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   class="svglite"
+   width="303.96829pt"
+   height="289.95587pt"
+   viewBox="0 0 303.96829 289.95587"
+   version="1.1"
+   id="svg365"
+   sodipodi:docname="DEGs_comb_positions_JL1058_noTL.svg"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview365"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="pt"
+     inkscape:zoom="1.0704811"
+     inkscape:cx="201.31135"
+     inkscape:cy="238.21065"
+     inkscape:window-width="1440"
+     inkscape:window-height="890"
+     inkscape:window-x="-6"
+     inkscape:window-y="-6"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg365"
+     showguides="false" />
+  <defs
+     id="defs1">
+    <style
+       type="text/css"
+       id="style1"><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+  ]]></style>
+  </defs>
+  <rect
+     style="fill:#ffffff;stroke-width:0.6;stroke:#ffffff"
+     id="rect4"
+     width="303.36829"
+     height="289.35587"
+     x="0.30000001"
+     y="0.30000001" />
+  <rect
+     width="79.693184%"
+     height="100%"
+     style="fill:none;stroke:none;stroke-width:0.89271"
+     id="rect1"
+     x="1.7012391"
+     y="1.0006196" />
+  <defs
+     id="defs2">
+    <clipPath
+       id="cpMC4wMHw0MzIuMDB8MC4wMHwyODguMDA=">
+      <rect
+         x="0"
+         y="0"
+         width="432"
+         height="288"
+         id="rect2" />
+    </clipPath>
+  </defs>
+  <g
+     clip-path="url(#cpMC4wMHw0MzIuMDB8MC4wMHwyODguMDA=)"
+     id="g2"
+     transform="translate(1.7012392,1.0006196)" />
+  <defs
+     id="defs3">
+    <clipPath
+       id="cpNDguMDd8MzM3Ljc5fDUuNDh8MjU2LjUw">
+      <rect
+         x="48.07"
+         y="5.48"
+         width="289.72"
+         height="251.02"
+         id="rect3" />
+    </clipPath>
+  </defs>
+  <g
+     clip-path="url(#cpNDguMDd8MzM3Ljc5fDUuNDh8MjU2LjUw)"
+     id="g341"
+     transform="translate(1.7012392,1.0006196)">
+    <circle
+       cx="57.599998"
+       cy="199.53999"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle3" />
+    <circle
+       cx="57.599998"
+       cy="100.38"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle4" />
+    <circle
+       cx="57.599998"
+       cy="68.160004"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle5" />
+    <circle
+       cx="76.660004"
+       cy="219.77"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle6" />
+    <circle
+       cx="76.660004"
+       cy="139.94"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle7" />
+    <circle
+       cx="76.660004"
+       cy="134.23"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle8" />
+    <circle
+       cx="76.660004"
+       cy="96.709999"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle9" />
+    <circle
+       cx="76.660004"
+       cy="86.269997"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle10" />
+    <circle
+       cx="114.78"
+       cy="204.46001"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle11" />
+    <circle
+       cx="114.78"
+       cy="139.14"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle12" />
+    <circle
+       cx="114.78"
+       cy="122.87"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle13" />
+    <circle
+       cx="114.78"
+       cy="112.66"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle14" />
+    <circle
+       cx="95.720001"
+       cy="237.10001"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle15" />
+    <circle
+       cx="95.720001"
+       cy="227.05"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle16" />
+    <circle
+       cx="95.720001"
+       cy="226.17999"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle17" />
+    <circle
+       cx="95.720001"
+       cy="115.28"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle18" />
+    <circle
+       cx="95.720001"
+       cy="112.43"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle19" />
+    <circle
+       cx="95.720001"
+       cy="108.91"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle20" />
+    <circle
+       cx="152.89999"
+       cy="242.24001"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle21" />
+    <circle
+       cx="152.89999"
+       cy="242.14999"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle22" />
+    <circle
+       cx="152.89999"
+       cy="236.03"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle23" />
+    <circle
+       cx="152.89999"
+       cy="198.83"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle24" />
+    <circle
+       cx="152.89999"
+       cy="151.72"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle25" />
+    <circle
+       cx="152.89999"
+       cy="136.17"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle26" />
+    <circle
+       cx="171.97"
+       cy="207.02"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle27" />
+    <circle
+       cx="171.97"
+       cy="147.62"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle28" />
+    <circle
+       cx="171.97"
+       cy="147.17999"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle29" />
+    <circle
+       cx="133.84"
+       cy="230.5"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle30" />
+    <circle
+       cx="133.84"
+       cy="160.28999"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle31" />
+    <circle
+       cx="133.84"
+       cy="146.50999"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle32" />
+    <circle
+       cx="133.84"
+       cy="132.73"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle33" />
+    <circle
+       cx="133.84"
+       cy="131.28999"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle34" />
+    <circle
+       cx="191.03"
+       cy="237.00999"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle35" />
+    <circle
+       cx="191.03"
+       cy="212.96001"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle36" />
+    <circle
+       cx="191.03"
+       cy="199.98"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle37" />
+    <circle
+       cx="191.03"
+       cy="155.47"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle38" />
+    <circle
+       cx="248.21001"
+       cy="171.03"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle39" />
+    <circle
+       cx="229.14999"
+       cy="237.67"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle40" />
+    <circle
+       cx="229.14999"
+       cy="183.28999"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle41" />
+    <circle
+       cx="229.14999"
+       cy="172.19"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle42" />
+    <circle
+       cx="210.09"
+       cy="237.39"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle43" />
+    <circle
+       cx="210.09"
+       cy="168.52"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle44" />
+    <circle
+       cx="286.58249"
+       cy="243.10001"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle45" />
+    <circle
+       cx="286.58249"
+       cy="242.73"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle46" />
+    <circle
+       cx="286.58249"
+       cy="242.67"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle47" />
+    <circle
+       cx="286.58249"
+       cy="240.25999"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle48" />
+    <circle
+       cx="286.58249"
+       cy="239.66"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle49" />
+    <circle
+       cx="286.58249"
+       cy="239.16"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle50" />
+    <circle
+       cx="286.58249"
+       cy="238.87"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle51" />
+    <circle
+       cx="286.58249"
+       cy="238.7"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle52" />
+    <circle
+       cx="286.58249"
+       cy="238.61"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle53" />
+    <circle
+       cx="286.58249"
+       cy="238.2"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle54" />
+    <circle
+       cx="286.58249"
+       cy="237.23"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle55" />
+    <circle
+       cx="286.58249"
+       cy="233.11"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle56" />
+    <circle
+       cx="286.58249"
+       cy="232.35001"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle57" />
+    <circle
+       cx="286.58249"
+       cy="232.27"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle58" />
+    <circle
+       cx="286.58249"
+       cy="230.28999"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle59" />
+    <circle
+       cx="286.58249"
+       cy="229.60001"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle60" />
+    <circle
+       cx="286.58249"
+       cy="228.28999"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle61" />
+    <circle
+       cx="286.58249"
+       cy="228.02"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle62" />
+    <circle
+       cx="286.58249"
+       cy="227.96001"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle63" />
+    <circle
+       cx="286.58249"
+       cy="227.49001"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle64" />
+    <circle
+       cx="286.58249"
+       cy="226.91"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle65" />
+    <circle
+       cx="286.58249"
+       cy="225.97"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle66" />
+    <circle
+       cx="286.58249"
+       cy="225.48"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle67" />
+    <circle
+       cx="286.58249"
+       cy="223.92"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle68" />
+    <circle
+       cx="286.58249"
+       cy="223.86"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle69" />
+    <circle
+       cx="286.58249"
+       cy="223.78"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle70" />
+    <circle
+       cx="286.58249"
+       cy="223.64"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle71" />
+    <circle
+       cx="286.58249"
+       cy="223.33"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle72" />
+    <circle
+       cx="286.58249"
+       cy="222.91"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle73" />
+    <circle
+       cx="286.58249"
+       cy="222.52"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle74" />
+    <circle
+       cx="286.58249"
+       cy="222.41"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle75" />
+    <circle
+       cx="286.58249"
+       cy="222.11"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle76" />
+    <circle
+       cx="286.58249"
+       cy="222.08"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle77" />
+    <circle
+       cx="286.58249"
+       cy="221.91"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle78" />
+    <circle
+       cx="286.58249"
+       cy="221.78"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle79" />
+    <circle
+       cx="286.58249"
+       cy="221.66"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle80" />
+    <circle
+       cx="286.58249"
+       cy="221.24001"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle81" />
+    <circle
+       cx="286.58249"
+       cy="219.75999"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle82" />
+    <circle
+       cx="286.58249"
+       cy="218.92"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle83" />
+    <circle
+       cx="286.58249"
+       cy="218.75999"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle84" />
+    <circle
+       cx="286.58249"
+       cy="218.67999"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle85" />
+    <circle
+       cx="286.58249"
+       cy="218.48"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle86" />
+    <circle
+       cx="286.58249"
+       cy="217.2"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle87" />
+    <circle
+       cx="286.58249"
+       cy="214.25999"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle88" />
+    <circle
+       cx="286.58249"
+       cy="212.64"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle89" />
+    <circle
+       cx="286.58249"
+       cy="212.55"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle90" />
+    <circle
+       cx="286.58249"
+       cy="211.45"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle91" />
+    <circle
+       cx="286.58249"
+       cy="210.22"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle92" />
+    <circle
+       cx="286.58249"
+       cy="209.99001"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle93" />
+    <circle
+       cx="286.58249"
+       cy="205.98"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle94" />
+    <circle
+       cx="286.58249"
+       cy="205.91"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle95" />
+    <circle
+       cx="286.58249"
+       cy="205.21001"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle96" />
+    <circle
+       cx="286.58249"
+       cy="205.11"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle97" />
+    <circle
+       cx="286.58249"
+       cy="204.7"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle98" />
+    <circle
+       cx="286.58249"
+       cy="204.66"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle99" />
+    <circle
+       cx="286.58249"
+       cy="204.42"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle100" />
+    <circle
+       cx="286.58249"
+       cy="204.16"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle101" />
+    <circle
+       cx="286.58249"
+       cy="204"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle102" />
+    <circle
+       cx="286.58249"
+       cy="203.53"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle103" />
+    <circle
+       cx="286.58249"
+       cy="203.47"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle104" />
+    <circle
+       cx="286.58249"
+       cy="202.91"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle105" />
+    <circle
+       cx="286.58249"
+       cy="202.64999"
+       r="1.95"
+       style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle106" />
+    <circle
+       cx="61.41"
+       cy="240.45"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle107" />
+    <circle
+       cx="61.41"
+       cy="236.85001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle108" />
+    <circle
+       cx="61.41"
+       cy="218.56"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle109" />
+    <circle
+       cx="61.41"
+       cy="215.73"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle110" />
+    <circle
+       cx="61.41"
+       cy="213.89"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle111" />
+    <circle
+       cx="61.41"
+       cy="210.36"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle112" />
+    <circle
+       cx="61.41"
+       cy="192.09"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle113" />
+    <circle
+       cx="61.41"
+       cy="190.99001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle114" />
+    <circle
+       cx="61.41"
+       cy="188.19"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle115" />
+    <circle
+       cx="61.41"
+       cy="184.21001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle116" />
+    <circle
+       cx="61.41"
+       cy="173.39999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle117" />
+    <circle
+       cx="61.41"
+       cy="169.02"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle118" />
+    <circle
+       cx="61.41"
+       cy="167.21001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle119" />
+    <circle
+       cx="61.41"
+       cy="165.25999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle120" />
+    <circle
+       cx="61.41"
+       cy="160.39"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle121" />
+    <circle
+       cx="61.41"
+       cy="159.77"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle122" />
+    <circle
+       cx="61.41"
+       cy="155.61"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle123" />
+    <circle
+       cx="61.41"
+       cy="146.23"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle124" />
+    <circle
+       cx="61.41"
+       cy="138.08"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle125" />
+    <circle
+       cx="61.41"
+       cy="133.85001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle126" />
+    <circle
+       cx="61.41"
+       cy="131.89999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle127" />
+    <circle
+       cx="61.41"
+       cy="131.38"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle128" />
+    <circle
+       cx="61.41"
+       cy="131.12"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle129" />
+    <circle
+       cx="61.41"
+       cy="130.98"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle130" />
+    <circle
+       cx="61.41"
+       cy="124.51"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle131" />
+    <circle
+       cx="61.41"
+       cy="121.97"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle132" />
+    <circle
+       cx="61.41"
+       cy="120.58"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle133" />
+    <circle
+       cx="61.41"
+       cy="109.23"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle134" />
+    <circle
+       cx="61.41"
+       cy="108.95"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle135" />
+    <circle
+       cx="61.41"
+       cy="106.81"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle136" />
+    <circle
+       cx="61.41"
+       cy="102.77"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle137" />
+    <circle
+       cx="61.41"
+       cy="100.66"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle138" />
+    <circle
+       cx="61.41"
+       cy="86.599998"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle139" />
+    <circle
+       cx="61.41"
+       cy="83.849998"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle140" />
+    <circle
+       cx="61.41"
+       cy="81.519997"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle141" />
+    <circle
+       cx="61.41"
+       cy="79.010002"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle142" />
+    <circle
+       cx="61.41"
+       cy="78.629997"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle143" />
+    <circle
+       cx="61.41"
+       cy="69.940002"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle144" />
+    <circle
+       cx="61.41"
+       cy="60.830002"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle145" />
+    <circle
+       cx="61.41"
+       cy="59.150002"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle146" />
+    <circle
+       cx="61.41"
+       cy="58.900002"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle147" />
+    <circle
+       cx="61.41"
+       cy="52.09"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle148" />
+    <circle
+       cx="61.41"
+       cy="32.869999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle149" />
+    <circle
+       cx="61.41"
+       cy="21.91"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle150" />
+    <circle
+       cx="80.470001"
+       cy="236.96001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle151" />
+    <circle
+       cx="80.470001"
+       cy="207.39"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle152" />
+    <circle
+       cx="80.470001"
+       cy="205.87"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle153" />
+    <circle
+       cx="80.470001"
+       cy="195.28999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle154" />
+    <circle
+       cx="80.470001"
+       cy="192.2"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle155" />
+    <circle
+       cx="80.470001"
+       cy="190.17"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle156" />
+    <circle
+       cx="80.470001"
+       cy="185.24001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle157" />
+    <circle
+       cx="80.470001"
+       cy="178.57001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle158" />
+    <circle
+       cx="80.470001"
+       cy="178.03999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle159" />
+    <circle
+       cx="80.470001"
+       cy="172.25999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle160" />
+    <circle
+       cx="80.470001"
+       cy="171.96001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle161" />
+    <circle
+       cx="80.470001"
+       cy="166.39999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle162" />
+    <circle
+       cx="80.470001"
+       cy="150.22"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle163" />
+    <circle
+       cx="80.470001"
+       cy="150.08"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle164" />
+    <circle
+       cx="80.470001"
+       cy="142.25"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle165" />
+    <circle
+       cx="80.470001"
+       cy="133.11"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle166" />
+    <circle
+       cx="80.470001"
+       cy="122.56"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle167" />
+    <circle
+       cx="80.470001"
+       cy="122.02"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle168" />
+    <circle
+       cx="80.470001"
+       cy="114.31"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle169" />
+    <circle
+       cx="80.470001"
+       cy="114.02"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle170" />
+    <circle
+       cx="80.470001"
+       cy="109.28"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle171" />
+    <circle
+       cx="80.470001"
+       cy="101.11"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle172" />
+    <circle
+       cx="80.470001"
+       cy="99.25"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle173" />
+    <circle
+       cx="80.470001"
+       cy="95.410004"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle174" />
+    <circle
+       cx="80.470001"
+       cy="90.400002"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle175" />
+    <circle
+       cx="80.470001"
+       cy="87.010002"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle176" />
+    <circle
+       cx="80.470001"
+       cy="86.82"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle177" />
+    <circle
+       cx="118.6"
+       cy="234.91"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle178" />
+    <circle
+       cx="118.6"
+       cy="226.36"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle179" />
+    <circle
+       cx="118.6"
+       cy="213.07001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle180" />
+    <circle
+       cx="118.6"
+       cy="211.88"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle181" />
+    <circle
+       cx="118.6"
+       cy="180.19"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle182" />
+    <circle
+       cx="118.6"
+       cy="162.99001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle183" />
+    <circle
+       cx="118.6"
+       cy="144.19"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle184" />
+    <circle
+       cx="118.6"
+       cy="137.64999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle185" />
+    <circle
+       cx="118.6"
+       cy="128.05"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle186" />
+    <circle
+       cx="118.6"
+       cy="127.04"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle187" />
+    <circle
+       cx="118.6"
+       cy="126.63"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle188" />
+    <circle
+       cx="118.6"
+       cy="122.02"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle189" />
+    <circle
+       cx="118.6"
+       cy="117.93"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle190" />
+    <circle
+       cx="99.529999"
+       cy="235.21001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle191" />
+    <circle
+       cx="99.529999"
+       cy="214.45"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle192" />
+    <circle
+       cx="99.529999"
+       cy="206.53999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle193" />
+    <circle
+       cx="99.529999"
+       cy="202.45"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle194" />
+    <circle
+       cx="99.529999"
+       cy="196.87"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle195" />
+    <circle
+       cx="99.529999"
+       cy="196.3"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle196" />
+    <circle
+       cx="99.529999"
+       cy="187.88"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle197" />
+    <circle
+       cx="99.529999"
+       cy="187.63"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle198" />
+    <circle
+       cx="99.529999"
+       cy="165.92999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle199" />
+    <circle
+       cx="99.529999"
+       cy="162.24001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle200" />
+    <circle
+       cx="99.529999"
+       cy="161.75"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle201" />
+    <circle
+       cx="99.529999"
+       cy="159.53"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle202" />
+    <circle
+       cx="99.529999"
+       cy="154.19"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle203" />
+    <circle
+       cx="99.529999"
+       cy="150.39"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle204" />
+    <circle
+       cx="99.529999"
+       cy="150.39"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle205" />
+    <circle
+       cx="99.529999"
+       cy="134.97"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle206" />
+    <circle
+       cx="99.529999"
+       cy="124.12"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle207" />
+    <circle
+       cx="99.529999"
+       cy="116.87"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle208" />
+    <circle
+       cx="99.529999"
+       cy="111.47"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle209" />
+    <circle
+       cx="156.72"
+       cy="217.75999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle210" />
+    <circle
+       cx="156.72"
+       cy="212.85001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle211" />
+    <circle
+       cx="156.72"
+       cy="198.42999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle212" />
+    <circle
+       cx="156.72"
+       cy="191.00999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle213" />
+    <circle
+       cx="156.72"
+       cy="184.03"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle214" />
+    <circle
+       cx="156.72"
+       cy="181.23"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle215" />
+    <circle
+       cx="156.72"
+       cy="174.56"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle216" />
+    <circle
+       cx="156.72"
+       cy="172.46001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle217" />
+    <circle
+       cx="156.72"
+       cy="167.7"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle218" />
+    <circle
+       cx="156.72"
+       cy="161.87"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle219" />
+    <circle
+       cx="156.72"
+       cy="147.75999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle220" />
+    <circle
+       cx="156.72"
+       cy="144.02"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle221" />
+    <circle
+       cx="156.72"
+       cy="138.08"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle222" />
+    <circle
+       cx="175.78"
+       cy="231.59"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle223" />
+    <circle
+       cx="175.78"
+       cy="229.59"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle224" />
+    <circle
+       cx="175.78"
+       cy="223.03"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle225" />
+    <circle
+       cx="175.78"
+       cy="219.39999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle226" />
+    <circle
+       cx="175.78"
+       cy="212.03"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle227" />
+    <circle
+       cx="175.78"
+       cy="206.12"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle228" />
+    <circle
+       cx="175.78"
+       cy="202.11"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle229" />
+    <circle
+       cx="175.78"
+       cy="188.86"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle230" />
+    <circle
+       cx="175.78"
+       cy="182.45"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle231" />
+    <circle
+       cx="175.78"
+       cy="171.97"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle232" />
+    <circle
+       cx="175.78"
+       cy="152.22"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle233" />
+    <circle
+       cx="175.78"
+       cy="145.38"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle234" />
+    <circle
+       cx="175.78"
+       cy="145.35001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle235" />
+    <circle
+       cx="137.66"
+       cy="239.59"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle236" />
+    <circle
+       cx="137.66"
+       cy="235.00999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle237" />
+    <circle
+       cx="137.66"
+       cy="234.89999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle238" />
+    <circle
+       cx="137.66"
+       cy="229.47"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle239" />
+    <circle
+       cx="137.66"
+       cy="203.86"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle240" />
+    <circle
+       cx="137.66"
+       cy="196.59"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle241" />
+    <circle
+       cx="137.66"
+       cy="193.85001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle242" />
+    <circle
+       cx="137.66"
+       cy="191.91"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle243" />
+    <circle
+       cx="137.66"
+       cy="166.33"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle244" />
+    <circle
+       cx="137.66"
+       cy="145.63"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle245" />
+    <circle
+       cx="194.84"
+       cy="243.17999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle246" />
+    <circle
+       cx="194.84"
+       cy="233.86"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle247" />
+    <circle
+       cx="194.84"
+       cy="221.45"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle248" />
+    <circle
+       cx="194.84"
+       cy="220.66"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle249" />
+    <circle
+       cx="194.84"
+       cy="213.16"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle250" />
+    <circle
+       cx="194.84"
+       cy="212.28"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle251" />
+    <circle
+       cx="194.84"
+       cy="211.07001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle252" />
+    <circle
+       cx="194.84"
+       cy="206.31"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle253" />
+    <circle
+       cx="194.84"
+       cy="202.17"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle254" />
+    <circle
+       cx="194.84"
+       cy="201.39"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle255" />
+    <circle
+       cx="194.84"
+       cy="193.39999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle256" />
+    <circle
+       cx="194.84"
+       cy="186.28"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle257" />
+    <circle
+       cx="194.84"
+       cy="186.08"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle258" />
+    <circle
+       cx="194.84"
+       cy="180.64999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle259" />
+    <circle
+       cx="194.84"
+       cy="177.36"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle260" />
+    <circle
+       cx="194.84"
+       cy="174.72"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle261" />
+    <circle
+       cx="194.84"
+       cy="164.92999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle262" />
+    <circle
+       cx="194.84"
+       cy="164.81"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle263" />
+    <circle
+       cx="194.84"
+       cy="164"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle264" />
+    <circle
+       cx="194.84"
+       cy="158.03"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle265" />
+    <circle
+       cx="252.02"
+       cy="243.21001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle266" />
+    <circle
+       cx="252.02"
+       cy="239.00999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle267" />
+    <circle
+       cx="252.02"
+       cy="231.83"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle268" />
+    <circle
+       cx="252.02"
+       cy="227.85001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle269" />
+    <circle
+       cx="252.02"
+       cy="217.17999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle270" />
+    <circle
+       cx="252.02"
+       cy="215.64999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle271" />
+    <circle
+       cx="252.02"
+       cy="212.55"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle272" />
+    <circle
+       cx="252.02"
+       cy="211.64999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle273" />
+    <circle
+       cx="252.02"
+       cy="207.89999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle274" />
+    <circle
+       cx="252.02"
+       cy="202.22"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle275" />
+    <circle
+       cx="252.02"
+       cy="185.98"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle276" />
+    <circle
+       cx="252.02"
+       cy="183.92"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle277" />
+    <circle
+       cx="232.96001"
+       cy="231.89"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle278" />
+    <circle
+       cx="232.96001"
+       cy="226"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle279" />
+    <circle
+       cx="232.96001"
+       cy="221.3"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle280" />
+    <circle
+       cx="232.96001"
+       cy="206.12"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle281" />
+    <circle
+       cx="232.96001"
+       cy="195.41"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle282" />
+    <circle
+       cx="232.96001"
+       cy="189.07001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle283" />
+    <circle
+       cx="232.96001"
+       cy="188.59"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle284" />
+    <circle
+       cx="232.96001"
+       cy="182.64"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle285" />
+    <circle
+       cx="232.96001"
+       cy="177.74001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle286" />
+    <circle
+       cx="213.89999"
+       cy="232.58"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle287" />
+    <circle
+       cx="213.89999"
+       cy="225.75"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle288" />
+    <circle
+       cx="213.89999"
+       cy="224.03999"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle289" />
+    <circle
+       cx="213.89999"
+       cy="221.14"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle290" />
+    <circle
+       cx="213.89999"
+       cy="208.14"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle291" />
+    <circle
+       cx="213.89999"
+       cy="188.32001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle292" />
+    <circle
+       cx="213.89999"
+       cy="187.81"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle293" />
+    <circle
+       cx="213.89999"
+       cy="175.52"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle294" />
+    <circle
+       cx="213.89999"
+       cy="172.74001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle295" />
+    <circle
+       cx="270.83801"
+       cy="240.35001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle296" />
+    <circle
+       cx="270.83801"
+       cy="229.47"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle297" />
+    <circle
+       cx="270.83801"
+       cy="225.13"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle298" />
+    <circle
+       cx="270.83801"
+       cy="223.47"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle299" />
+    <circle
+       cx="270.83801"
+       cy="213.98"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle300" />
+    <circle
+       cx="270.83801"
+       cy="212.46001"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle301" />
+    <circle
+       cx="270.83801"
+       cy="206.91"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle302" />
+    <circle
+       cx="270.83801"
+       cy="194.67"
+       r="1.95"
+       style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+       id="circle303" />
+    <line
+       x1="59.509998"
+       y1="245.09"
+       x2="59.509998"
+       y2="16.889999"
+       style="stroke-width:1.07;stroke-linecap:butt"
+       id="line303" />
+    <line
+       x1="78.57"
+       y1="245.09"
+       x2="78.57"
+       y2="81.440002"
+       style="stroke-width:1.07;stroke-linecap:butt"
+       id="line304" />
+    <line
+       x1="116.69"
+       y1="245.09"
+       x2="116.69"
+       y2="111.68"
+       style="stroke-width:1.07;stroke-linecap:butt"
+       id="line305" />
+    <line
+       x1="97.629997"
+       y1="245.09"
+       x2="97.629997"
+       y2="107.68"
+       style="stroke-width:1.07;stroke-linecap:butt"
+       id="line306" />
+    <line
+       x1="154.81"
+       y1="245.09"
+       x2="154.81"
+       y2="134.00999"
+       style="stroke-width:1.07;stroke-linecap:butt"
+       id="line307" />
+    <line
+       x1="173.87"
+       y1="245.09"
+       x2="173.87"
+       y2="143.99001"
+       style="stroke-width:1.07;stroke-linecap:butt"
+       id="line308" />
+    <line
+       x1="135.75"
+       y1="245.09"
+       x2="135.75"
+       y2="129.72"
+       style="stroke-width:1.07;stroke-linecap:butt"
+       id="line309" />
+    <line
+       x1="192.92999"
+       y1="245.09"
+       x2="192.92999"
+       y2="153.24001"
+       style="stroke-width:1.07;stroke-linecap:butt"
+       id="line310" />
+    <line
+       x1="250.11"
+       y1="245.09"
+       x2="250.11"
+       y2="169.85001"
+       style="stroke-width:1.07;stroke-linecap:butt"
+       id="line311" />
+    <line
+       x1="231.05"
+       y1="245.09"
+       x2="231.05"
+       y2="169.10001"
+       style="stroke-width:1.07;stroke-linecap:butt"
+       id="line312" />
+    <line
+       x1="211.99001"
+       y1="245.09"
+       x2="211.99001"
+       y2="162.88"
+       style="stroke-width:1.07;stroke-linecap:butt"
+       id="line313" />
+    <line
+       x1="269.17999"
+       y1="245.09"
+       x2="269.17999"
+       y2="188.09"
+       style="stroke-width:1.07;stroke-linecap:butt"
+       id="line314" />
+    <line
+       x1="288.23999"
+       y1="245.09"
+       x2="288.23999"
+       y2="201.17999"
+       style="stroke-width:1.07;stroke-linecap:butt"
+       id="line315" />
+    <polygon
+       points="61.46,243.14 57.55,243.14 57.55,247.05 61.46,247.05 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon317" />
+    <polygon
+       points="61.46,14.93 57.55,14.93 57.55,18.84 61.46,18.84 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon318" />
+    <polygon
+       points="80.52,243.14 76.61,243.14 76.61,247.05 80.52,247.05 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon319" />
+    <polygon
+       points="80.52,79.48 76.61,79.48 76.61,83.39 80.52,83.39 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon320" />
+    <polygon
+       points="118.64,109.72 114.73,109.72 114.73,113.63 118.64,113.63 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon321" />
+    <polygon
+       points="99.58,243.14 95.67,243.14 95.67,247.05 99.58,247.05 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon322" />
+    <polygon
+       points="99.58,105.73 95.67,105.73 95.67,109.64 99.58,109.64 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon323" />
+    <polygon
+       points="156.77,243.14 152.86,243.14 152.86,247.05 156.77,247.05 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon324" />
+    <polygon
+       points="156.77,132.05 152.86,132.05 152.86,135.96 156.77,135.96 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon325" />
+    <polygon
+       points="175.83,243.14 171.92,243.14 171.92,247.05 175.83,247.05 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon326" />
+    <polygon
+       points="175.83,142.04 171.92,142.04 171.92,145.95 175.83,145.95 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon327" />
+    <polygon
+       points="137.7,243.14 133.8,243.14 133.8,247.05 137.7,247.05 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon328" />
+    <polygon
+       points="137.7,127.76 133.8,127.76 133.8,131.67 137.7,131.67 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon329" />
+    <polygon
+       points="194.89,243.14 190.98,243.14 190.98,247.05 194.89,247.05 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon330" />
+    <polygon
+       points="194.89,151.29 190.98,151.29 190.98,155.2 194.89,155.2 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon331" />
+    <polygon
+       points="252.07,243.14 248.16,243.14 248.16,247.05 252.07,247.05 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon332" />
+    <polygon
+       points="252.07,167.89 248.16,167.89 248.16,171.8 252.07,171.8 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon333" />
+    <polygon
+       points="233.01,243.14 229.1,243.14 229.1,247.05 233.01,247.05 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon334" />
+    <polygon
+       points="233.01,167.14 229.1,167.14 229.1,171.05 233.01,171.05 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon335" />
+    <polygon
+       points="213.95,243.14 210.04,243.14 210.04,247.05 213.95,247.05 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon336" />
+    <polygon
+       points="213.95,160.92 210.04,160.92 210.04,164.83 213.95,164.83 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon337" />
+    <polygon
+       points="271.13,243.14 267.22,243.14 267.22,247.05 271.13,247.05 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon338" />
+    <polygon
+       points="271.13,186.14 267.22,186.14 267.22,190.05 271.13,190.05 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon339" />
+    <polygon
+       points="290.19,243.14 286.28,243.14 286.28,247.05 290.19,247.05 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon340" />
+    <polygon
+       points="290.19,199.22 286.28,199.22 286.28,203.13 290.19,203.13 "
+       style="fill:#000000;stroke:none;stroke-width:0.71"
+       id="polygon341" />
+  </g>
+  <g
+     clip-path="url(#cpMC4wMHw0MzIuMDB8MC4wMHwyODguMDA=)"
+     id="g365"
+     transform="translate(1.7012392,1.0006196)">
+    <text
+       x="43.139999"
+       y="248.24001"
+       text-anchor="end"
+       style="font-size:8.8px;font-family:Arial;fill:#4d4d4d"
+       lengthAdjust="spacingAndGlyphs"
+       id="text341">0e+00</text>
+    <text
+       x="43.139999"
+       y="198.12"
+       text-anchor="end"
+       style="font-size:8.8px;font-family:Arial;fill:#4d4d4d"
+       lengthAdjust="spacingAndGlyphs"
+       id="text342">1e+06</text>
+    <text
+       x="43.139999"
+       y="148"
+       text-anchor="end"
+       style="font-size:8.8px;font-family:Arial;fill:#4d4d4d"
+       lengthAdjust="spacingAndGlyphs"
+       id="text343">2e+06</text>
+    <text
+       x="43.139999"
+       y="97.879997"
+       text-anchor="end"
+       style="font-size:8.8px;font-family:Arial;fill:#4d4d4d"
+       lengthAdjust="spacingAndGlyphs"
+       id="text344">3e+06</text>
+    <text
+       x="43.139999"
+       y="47.759998"
+       text-anchor="end"
+       style="font-size:8.8px;font-family:Arial;fill:#4d4d4d"
+       lengthAdjust="spacingAndGlyphs"
+       id="text345">4e+06</text>
+    <text
+       x="59.509998"
+       y="267.73999"
+       text-anchor="middle"
+       style="font-size:8.8px;font-family:Arial;fill:#4d4d4d"
+       lengthAdjust="spacingAndGlyphs"
+       id="text346">1</text>
+    <text
+       x="78.57"
+       y="267.73999"
+       text-anchor="middle"
+       style="font-size:8.8px;font-family:Arial;fill:#4d4d4d"
+       lengthAdjust="spacingAndGlyphs"
+       id="text347">2</text>
+    <text
+       x="97.629997"
+       y="267.73999"
+       text-anchor="middle"
+       style="font-size:8.8px;font-family:Arial;fill:#4d4d4d"
+       lengthAdjust="spacingAndGlyphs"
+       id="text348">4</text>
+    <text
+       x="116.69"
+       y="267.73999"
+       text-anchor="middle"
+       style="font-size:8.8px;font-family:Arial;fill:#4d4d4d"
+       lengthAdjust="spacingAndGlyphs"
+       id="text349">3</text>
+    <text
+       x="135.75"
+       y="267.73999"
+       text-anchor="middle"
+       style="font-size:8.8px;font-family:Arial;fill:#4d4d4d"
+       lengthAdjust="spacingAndGlyphs"
+       id="text350">7</text>
+    <text
+       x="154.81"
+       y="267.73999"
+       text-anchor="middle"
+       style="font-size:8.8px;font-family:Arial;fill:#4d4d4d"
+       lengthAdjust="spacingAndGlyphs"
+       id="text351">5</text>
+    <text
+       x="173.87"
+       y="267.73999"
+       text-anchor="middle"
+       style="font-size:8.8px;font-family:Arial;fill:#4d4d4d"
+       lengthAdjust="spacingAndGlyphs"
+       id="text352">6</text>
+    <text
+       x="192.92999"
+       y="267.73999"
+       text-anchor="middle"
+       style="font-size:8.8px;font-family:Arial;fill:#4d4d4d"
+       lengthAdjust="spacingAndGlyphs"
+       id="text353">8</text>
+    <text
+       x="211.99001"
+       y="267.73999"
+       text-anchor="middle"
+       style="font-size:8.8px;font-family:Arial;fill:#4d4d4d"
+       lengthAdjust="spacingAndGlyphs"
+       id="text354">11</text>
+    <text
+       x="231.05"
+       y="267.73999"
+       text-anchor="middle"
+       style="font-size:8.8px;font-family:Arial;fill:#4d4d4d"
+       lengthAdjust="spacingAndGlyphs"
+       id="text355">10</text>
+    <text
+       x="250.11"
+       y="267.73999"
+       text-anchor="middle"
+       style="font-size:8.8px;font-family:Arial;fill:#4d4d4d"
+       lengthAdjust="spacingAndGlyphs"
+       id="text356">9</text>
+    <text
+       x="269.17999"
+       y="267.73999"
+       text-anchor="middle"
+       style="font-size:8.8px;font-family:Arial;fill:#4d4d4d"
+       lengthAdjust="spacingAndGlyphs"
+       id="text357">12</text>
+    <text
+       x="288.23999"
+       y="267.73999"
+       text-anchor="middle"
+       style="font-size:8.8px;font-family:Arial;fill:#4d4d4d"
+       lengthAdjust="spacingAndGlyphs"
+       id="text358">13</text>
+    <text
+       x="174.92999"
+       y="280.20001"
+       text-anchor="middle"
+       style="font-size:11px;font-family:Arial"
+       lengthAdjust="spacingAndGlyphs"
+       id="text361">Chromosome</text>
+    <text
+       transform="rotate(-90,72.175,58.815)"
+       text-anchor="middle"
+       style="font-size:11px;font-family:Arial"
+       lengthAdjust="spacingAndGlyphs"
+       id="text362">Position (bp)</text>
+    <g
+       id="g366"
+       transform="translate(-163.5,-69)">
+      <circle
+         cx="362.87"
+         cy="130.19"
+         r="1.95"
+         style="fill:#0000ff;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+         id="circle363" />
+      <circle
+         cx="362.87"
+         cy="147.47"
+         r="1.95"
+         style="fill:#ff0000;fill-opacity:0.3;stroke:none;stroke-width:0.71"
+         id="circle364" />
+      <text
+         x="376.98999"
+         y="133.34"
+         style="font-size:8.8px;font-family:Arial"
+         lengthAdjust="spacingAndGlyphs"
+         id="text364">Up in <tspan
+   style="font-style:italic"
+   id="tspan366">stb2Δ</tspan></text>
+      <polygon
+         points="57.55,18.84 61.46,18.84 61.46,14.93 57.55,14.93 "
+         style="fill:#000000;stroke:none;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10"
+         id="polygon318-9"
+         transform="translate(303.365,147.86)"
+         inkscape:label="polygon318-9" />
+      <text
+         x="376.98999"
+         y="150.62"
+         style="font-size:8.8px;font-family:Arial"
+         lengthAdjust="spacingAndGlyphs"
+         id="text365">Up in WT</text>
+      <text
+         x="376.98999"
+         y="167.0202"
+         style="font-size:8.8px;font-family:Arial;white-space:pre"
+         lengthAdjust="spacingAndGlyphs"
+         id="text365-3">Telomere</text>
+    </g>
+  </g>
+</svg>

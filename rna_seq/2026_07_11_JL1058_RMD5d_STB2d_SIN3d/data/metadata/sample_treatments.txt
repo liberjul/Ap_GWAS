@@ -1,0 +1,17 @@
+ArrayTaskID	FilePrefix	Genotype	TreatmentShort	Treatement	Rep	Timepoint_hr
+1	FFJWF8_1_WT-1-24	WT	WT	JL1058WT on lettuce leaves 24 hr	1	24
+2	FFJWF8_2_WT-2-24	WT	WT	JL1058WT on lettuce leaves 24 hr	2	24
+3	FFJWF8_3_WT-3-24	WT	WT	JL1058WT on lettuce leaves 24 hr	3	24
+4	FFJWF8_4_WT-4-24	WT	WT	JL1058WT on lettuce leaves 24 hr	4	24
+5	FFJWF8_5_rmd5d-1-24	rmd5d	rmd5d	JL1058rmd5d on lettuce leaves 24 hr	1	24
+6	FFJWF8_6_rmd5d-2-24	rmd5d	rmd5d	JL1058rmd5d on lettuce leaves 24 hr	2	24
+7	FFJWF8_7_rmd5d-3-24	rmd5d	rmd5d	JL1058rmd5d on lettuce leaves 24 hr	3	24
+8	FFJWF8_8_rmd5d-4-24	rmd5d	rmd5d	JL1058rmd5d on lettuce leaves 24 hr	4	24
+9	FFJWF8_9_stb2d-1-24	stb2d	stb2d	JL1058stb2d on lettuce leaves 24 hr	1	24
+10	FFJWF8_10_stb2d-2-24	stb2d	stb2d	JL1058stb2d on lettuce leaves 24 hr	2	24
+11	FFJWF8_11_stb2d-3-24	stb2d	stb2d	JL1058stb2d on lettuce leaves 24 hr	3	24
+12	FFJWF8_12_stb2d-4-24	stb2d	stb2d	JL1058stb2d on lettuce leaves 24 hr	4	24
+13	FFJWF8_13_sin3d-1-24	sin3d	sin3d	JL1058sin3d on lettuce leaves 24 hr	1	24
+14	FFJWF8_14_sin3d-2-24	sin3d	sin3d	JL1058sin3d on lettuce leaves 24 hr	2	24
+15	FFJWF8_15_sin3d-3-24	sin3d	sin3d	JL1058sin3d on lettuce leaves 24 hr	3	24
+16	FFJWF8_16_sin3d-4-24	sin3d	sin3d	JL1058sin3d on lettuce leaves 24 hr	4	24

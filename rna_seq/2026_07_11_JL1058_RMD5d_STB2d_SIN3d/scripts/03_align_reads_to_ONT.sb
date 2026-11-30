@@ -1,0 +1,36 @@
+#!/bin/bash --login
+########## Define Resources Needed with SBATCH Lines ##########
+
+#SBATCH --time=00:10:00             # limit of wall clock time - how long the job will run (same as -t)
+#SBATCH --ntasks=1                 # number of tasks - how many tasks (nodes) that you require (same as -n)
+#SBATCH --cpus-per-task=24          # number of CPUs (or cores) per task (same as -c)
+#SBATCH --mem=16G                   # memory required per node - amount of memory (in bytes)
+#SBATCH --array=1-16
+#SBATCH --job-name=align_reads_for_DE_ONT        # you can give your job a name for easier identification (same as -J)
+#SBATCH --output=%x-%j.SLURMout
+#SBATCH --partition=scavenger
+
+########## Command Lines to Run ##########
+
+module load STAR/2.7.11a
+DATADIR=/work/jal138/RNASeq/JL1058_SIN3/data
+REFDIR=~/RNAseq/JL1058_202507/data/ref_genome
+CONFIG=array_config.txt
+mkdir -p $DATADIR/aligned_reads_ONT
+
+ACC=$(awk -v ArrayTaskID=$SLURM_ARRAY_TASK_ID '$1==ArrayTaskID {print $2}' $CONFIG)
+
+if [ -f $DATADIR/filtered_reads/"$ACC".filt.fastq ] && ! [ -f $DATADIR/aligned_reads/"$ACC".sam ]
+then
+  echo "$ACC"
+  STAR --runThreadN 16 \
+      --genomeDir $REFDIR/genomeDirDE_ONT \
+      --readFilesIn $DATADIR/filtered_reads/"$ACC".filt.fastq \
+      --outFileNamePrefix $DATADIR/aligned_reads_ONT/"$ACC". \
+      --quantMode GeneCounts
+else
+  echo $ACC " is not in the directory"
+fi
+
+scontrol show job $SLURM_JOB_ID     ### write job information to output file
+

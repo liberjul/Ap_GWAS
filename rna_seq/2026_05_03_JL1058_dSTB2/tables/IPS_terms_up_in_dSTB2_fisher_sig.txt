@@ -1,0 +1,12 @@
+accession	n	p	p.adj	p.adj.signif	source	description	total	count_all	count_up	count_down	count_not_up	count_not_down
+SSF49313	107233	2.29e-9	4.57e-5	****	SUPERFAMILY	Cadherin-like	4	4	4	0	0	4
+PTHR34818	107233	3.39e-8	6.77e-4	***	PANTHER	PROTEIN BLI-3	6	6	4	0	2	6
+PTHR43374	107233	3.39e-8	6.77e-4	***	PANTHER	FLAVIN PRENYLTRANSFERASE	6	6	4	0	2	6
+PF16242	107233	3.39e-8	6.77e-4	***	Pfam	Pyridoxamine 5'-phosphate oxidase like	6	6	4	0	2	6
+PTHR33365	107233	2.8e-7	0.00559	**	PANTHER	YALI0B05434P	9	9	4	0	5	9
+PF11807	107233	2.8e-7	0.00559	**	Pfam	Mycotoxin biosynthesis protein UstYa	9	9	4	0	5	9
+PF05345	107233	3.31e-7	0.00661	**	Pfam	Putative Ig domain	3	3	3	0	0	3
+PR00300	107233	7.26e-7	0.0145	*	PRINTS	ATP-dependent Clp protease ATP-binding subunit signature	11	11	4	0	7	11
+G3DSA:3.90.1150.80	107233	1.32e-6	0.0263	*	Gene3D	-	4	4	3	0	1	4
+PTHR28006	107233	1.32e-6	0.0263	*	PANTHER	MONOPOLIN COMPLEX SUBUNIT CSM1	4	4	3	0	1	4
+PF12539	107233	1.32e-6	0.0263	*	Pfam	Chromosome segregation protein Csm1/Pcs1	4	4	3	0	1	4

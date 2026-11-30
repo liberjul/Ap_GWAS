@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Session genome="..\..\..\..\Microbial_traits\Aureobasidium\Genome_seqs\JL1058_v3_RM.fasta" locus="All" version="8">
+    <Resources>
+        <Resource path="..\..\..\..\Microbial_traits\Aureobasidium\Genome_seqs\JL1058_v3_BRAKER.gtf" type="gtf"/>
+        <Resource path="dwn_in_dSTB2.gtf" type="gtf"/>
+        <Resource path="up_in_dSTB2.gtf" type="gtf"/>
+    </Resources>
+    <Panel height="666" name="FeaturePanel" width="1422">
+        <Track attributeKey="Reference sequence" clazz="org.broad.igv.track.SequenceTrack" fontSize="10" id="Reference sequence" name="Reference sequence" sequenceTranslationStrandValue="POSITIVE" shouldShowTranslation="true" visible="true"/>
+        <Track attributeKey="JL1058_v3_BRAKER.gtf" clazz="org.broad.igv.track.FeatureTrack" colorScale="ContinuousColorScale;0.0;253.0;255,255,255;0,0,178" fontSize="10" groupByStrand="false" id="C:\Users\jal138\Duke Bio_Ea Dropbox\He Lab\Julian_Liber\Microbial_traits\Aureobasidium\Genome_seqs\JL1058_v3_BRAKER.gtf" name="JL1058_v3_BRAKER.gtf" visible="true"/>
+        <Track attributeKey="dwn_in_dSTB2.gtf" clazz="org.broad.igv.track.FeatureTrack" colorScale="ContinuousColorScale;0.0;4.0;255,255,255;0,0,178" fontSize="10" groupByStrand="false" id="C:\Users\jal138\Duke Bio_Ea Dropbox\He Lab\Julian_Liber\RNASeq\2026_05_03_JL1058_dSTB2\data\sequences\dwn_in_dSTB2.gtf" name="dwn_in_dSTB2.gtf" visible="true"/>
+        <Track attributeKey="up_in_dSTB2.gtf" clazz="org.broad.igv.track.FeatureTrack" colorScale="ContinuousColorScale;0.0;1.0;255,255,255;0,0,178" fontSize="10" groupByStrand="false" id="C:\Users\jal138\Duke Bio_Ea Dropbox\He Lab\Julian_Liber\RNASeq\2026_05_03_JL1058_dSTB2\data\sequences\up_in_dSTB2.gtf" name="up_in_dSTB2.gtf" visible="true"/>
+    </Panel>
+    <PanelLayout dividerFractions="0.008862629246676515"/>
+    <HiddenAttributes>
+        <Attribute name="DATA FILE"/>
+        <Attribute name="DATA TYPE"/>
+        <Attribute name="NAME"/>
+    </HiddenAttributes>
+</Session>

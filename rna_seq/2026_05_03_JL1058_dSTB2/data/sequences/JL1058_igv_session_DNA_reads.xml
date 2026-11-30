@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Session genome="..\..\..\..\Microbial_traits\Aureobasidium\Genome_seqs\JL1058_ONTpolish_RM.fasta" locus="contig_18:0-5251" version="8">
+    <Resources>
+        <Resource path="JL1058.aligned.bam" type="bam"/>
+        <Resource path="JL1058_ONT_reads_to_genome.sort.bam" type="bam"/>
+        <Resource path="dwn_in_dSTB2.gtf" type="gtf"/>
+        <Resource path="..\..\..\2025_05_29_JL_PC_NW\data\genome_viewer\standard4hr-1_S56.Aligned.fwd.bw" type="bw"/>
+        <Resource path="..\..\..\..\Microbial_traits\Aureobasidium\Genome_seqs\JL1058_ONTpolish_BRAKER3_annot.gff3" type="gff3"/>
+        <Resource path="..\..\..\2025_05_29_JL_PC_NW\data\genome_viewer\standard4hr-1_S56.Aligned.rev.bw" type="bw"/>
+        <Resource path="up_in_dSTB2.gtf" type="gtf"/>
+    </Resources>
+    <Panel height="251" name="DataPanel" width="1901">
+        <Track attributeKey="standard4hr-1_S56.Aligned.fwd.bw" autoScale="false" clazz="org.broad.igv.track.DataSourceTrack" fontSize="10" id="C:\Users\jal138\Duke Bio_Ea Dropbox\He Lab\Julian_Liber\RNASeq\2025_05_29_JL_PC_NW\data\genome_viewer\standard4hr-1_S56.Aligned.fwd.bw" name="standard4hr-1_S56.Aligned.fwd.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="17863.717" minimum="0.0" type="LOG"/>
+        </Track>
+        <Track attributeKey="standard4hr-1_S56.Aligned.rev.bw" autoScale="false" clazz="org.broad.igv.track.DataSourceTrack" fontSize="10" id="C:\Users\jal138\Duke Bio_Ea Dropbox\He Lab\Julian_Liber\RNASeq\2025_05_29_JL_PC_NW\data\genome_viewer\standard4hr-1_S56.Aligned.rev.bw" name="standard4hr-1_S56.Aligned.rev.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="13163.316" minimum="0.0" type="LOG"/>
+        </Track>
+        <Track attributeKey="JL1058_ONTpolish_BRAKER3_annot.gff3" clazz="org.broad.igv.track.FeatureTrack" colorScale="ContinuousColorScale;0.0;229.0;255,255,255;0,0,178" displayMode="EXPANDED" fontSize="10" groupByStrand="false" id="C:\Users\jal138\Duke Bio_Ea Dropbox\He Lab\Julian_Liber\Microbial_traits\Aureobasidium\Genome_seqs\JL1058_ONTpolish_BRAKER3_annot.gff3" name="JL1058_ONTpolish_BRAKER3_annot.gff3" visible="true"/>
+    </Panel>
+    <Panel height="1948" name="Panel1779716536591" width="1901">
+        <Track attributeKey="JL1058_ONT_reads_to_genome.sort.bam Coverage" autoScale="true" clazz="org.broad.igv.sam.CoverageTrack" fontSize="10" id="C:\Users\jal138\Duke Bio_Ea Dropbox\He Lab\Julian_Liber\RNASeq\2026_05_03_JL1058_dSTB2\data\sequences\JL1058_ONT_reads_to_genome.sort.bam_coverage" name="JL1058_ONT_reads_to_genome.sort.bam Coverage" snpThreshold="0.2" visible="true">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="44.0" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="JL1058_ONT_reads_to_genome.sort.bam Junctions" autoScale="false" clazz="org.broad.igv.sam.SpliceJunctionTrack" fontSize="10" groupByStrand="false" height="60" id="C:\Users\jal138\Duke Bio_Ea Dropbox\He Lab\Julian_Liber\RNASeq\2026_05_03_JL1058_dSTB2\data\sequences\JL1058_ONT_reads_to_genome.sort.bam_junctions" maxdepth="50" name="JL1058_ONT_reads_to_genome.sort.bam Junctions" visible="false"/>
+        <Track attributeKey="JL1058_ONT_reads_to_genome.sort.bam" clazz="org.broad.igv.sam.AlignmentTrack" color="185,185,185" displayMode="EXPANDED" experimentType="THIRD_GEN" fontSize="10" id="C:\Users\jal138\Duke Bio_Ea Dropbox\He Lab\Julian_Liber\RNASeq\2026_05_03_JL1058_dSTB2\data\sequences\JL1058_ONT_reads_to_genome.sort.bam" name="JL1058_ONT_reads_to_genome.sort.bam" visible="true">
+            <RenderOptions colorOption="READ_STRAND" shadeAlignmentsByOption="MAPPING_QUALITY_HIGH"/>
+        </Track>
+    </Panel>
+    <Panel height="2200" name="Panel1779740335217" width="1901">
+        <Track attributeKey="JL1058.aligned.bam Coverage" autoScale="true" clazz="org.broad.igv.sam.CoverageTrack" fontSize="10" id="C:\Users\jal138\Duke Bio_Ea Dropbox\He Lab\Julian_Liber\RNASeq\2026_05_03_JL1058_dSTB2\data\sequences\JL1058.aligned.bam_coverage" name="JL1058.aligned.bam Coverage" snpThreshold="0.2" visible="true">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="113.0" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="JL1058.aligned.bam Junctions" autoScale="false" clazz="org.broad.igv.sam.SpliceJunctionTrack" fontSize="10" groupByStrand="false" height="60" id="C:\Users\jal138\Duke Bio_Ea Dropbox\He Lab\Julian_Liber\RNASeq\2026_05_03_JL1058_dSTB2\data\sequences\JL1058.aligned.bam_junctions" maxdepth="50" name="JL1058.aligned.bam Junctions" visible="false"/>
+        <Track attributeKey="JL1058.aligned.bam" clazz="org.broad.igv.sam.AlignmentTrack" color="185,185,185" displayMode="EXPANDED" experimentType="OTHER" fontSize="10" id="C:\Users\jal138\Duke Bio_Ea Dropbox\He Lab\Julian_Liber\RNASeq\2026_05_03_JL1058_dSTB2\data\sequences\JL1058.aligned.bam" name="JL1058.aligned.bam" visible="true">
+            <RenderOptions colorOption="READ_STRAND" shadeAlignmentsByOption="MAPPING_QUALITY_HIGH"/>
+        </Track>
+    </Panel>
+    <Panel height="87" name="FeaturePanel" width="1901">
+        <Track attributeKey="Reference sequence" clazz="org.broad.igv.track.SequenceTrack" fontSize="10" id="Reference sequence" name="Reference sequence" sequenceTranslationStrandValue="POSITIVE" shouldShowTranslation="true" visible="true"/>
+        <Track attributeKey="dwn_in_dSTB2.gtf" clazz="org.broad.igv.track.FeatureTrack" fontSize="10" groupByStrand="false" id="C:\Users\jal138\Duke Bio_Ea Dropbox\He Lab\Julian_Liber\RNASeq\2026_05_03_JL1058_dSTB2\data\sequences\dwn_in_dSTB2.gtf" name="dwn_in_dSTB2.gtf" visible="true"/>
+        <Track attributeKey="up_in_dSTB2.gtf" clazz="org.broad.igv.track.FeatureTrack" fontSize="10" groupByStrand="false" id="C:\Users\jal138\Duke Bio_Ea Dropbox\He Lab\Julian_Liber\RNASeq\2026_05_03_JL1058_dSTB2\data\sequences\up_in_dSTB2.gtf" name="up_in_dSTB2.gtf" visible="true"/>
+    </Panel>
+    <PanelLayout dividerFractions="0.3178391959798995,0.6407035175879398,0.8844221105527639"/>
+    <HiddenAttributes>
+        <Attribute name="DATA FILE"/>
+        <Attribute name="DATA TYPE"/>
+        <Attribute name="NAME"/>
+    </HiddenAttributes>
+</Session>

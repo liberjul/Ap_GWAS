@@ -1,0 +1,15 @@
+chrom	5' telomere	3' telomere
+contig_01	Yes	Yes
+contig_02	Yes	Yes
+contig_03	No	Yes
+contig_04	Yes	Yes
+contig_05	Yes	Yes
+contig_06	Yes	Yes
+contig_07	Yes	Yes
+contig_08	Yes	Yes
+contig_09	Yes	Yes
+contig_10	Yes	Yes
+contig_11	Yes	Yes
+contig_12	Yes	Yes
+contig_13	Yes	Yes
+contig_14	No	No

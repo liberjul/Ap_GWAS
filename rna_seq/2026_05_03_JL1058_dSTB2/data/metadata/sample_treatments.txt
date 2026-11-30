@@ -1,0 +1,9 @@
+ArrayTaskID	FilePrefix	Genotype	TreatmentShort	Treatment	Rep	Timepoint_hr
+1	WN6FWX_1_WT-1-24	WT	WT	JL1058WT on lettuce leaves 24 hr	1	24
+2	WN6FWX_2_WT-2-24	WT	WT	JL1058WT on lettuce leaves 24 hr	2	24
+3	WN6FWX_3_WT-3-24	WT	WT	JL1058WT on lettuce leaves 24 hr	3	24
+4	WN6FWX_4_WT-4-24	WT	WT	JL1058WT on lettuce leaves 24 hr	4	24
+5	WN6FWX_5_dSTB2-1-24	dSTB2	dSTB2	JL1058dSTB2 on lettuce leaves 24 hr	1	24
+6	WN6FWX_6_dSTB2-2-24	dSTB2	dSTB2	JL1058dSTB2 on lettuce leaves 24 hr	2	24
+7	WN6FWX_7_dSTB2-3-24	dSTB2	dSTB2	JL1058dSTB2 on lettuce leaves 24 hr	3	24
+8	WN6FWX_8_dSTB2-4-24	dSTB2	dSTB2	JL1058dSTB2 on lettuce leaves 24 hr	4	24

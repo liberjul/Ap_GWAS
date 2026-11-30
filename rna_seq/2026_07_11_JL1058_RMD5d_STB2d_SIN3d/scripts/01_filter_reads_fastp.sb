@@ -1,0 +1,31 @@
+#!/bin/bash --login
+########## Define Resources Needed with SBATCH Lines ##########
+
+#SBATCH --time=00:10:00             # limit of wall clock time - how long the job will run (same as -t)
+#SBATCH --ntasks=1                 # number of tasks - how many tasks (nodes) that you require (same as -n)
+#SBATCH --cpus-per-task=4          # number of CPUs (or cores) per task (same as -c)
+#SBATCH --mem=4G                   # memory required per node - amount of memory (in bytes)
+#SBATCH --array=1-4,9-16
+#SBATCH --job-name=filter_reads        # you can give your job a name for easier identification (same as -J)
+#SBATCH --partition=scavenger
+#SBATCH --output=%x-%j.SLURMout
+
+########## Command Lines to Run ##########
+
+WORKDIR=/work/jal138/RNASeq/JL1058_SIN3/data
+CONFIG=array_config.txt
+ACC=$(awk -v ArrayTaskID=$SLURM_ARRAY_TASK_ID '$1==ArrayTaskID {print $2}' $CONFIG)
+
+mkdir -p $WORKDIR/filtered_reads
+if [ -f $WORKDIR/raw_data/"$ACC".fastq.gz ] && ! [ -f $WORKDIR/filtered_reads/"$ACC".filt.fastq ]
+then
+  echo "$ACC"
+  fastp -w $SLURM_CPUS_PER_TASK -i $WORKDIR/raw_data/"$ACC".fastq.gz \
+    -o $WORKDIR/filtered_reads/"$ACC".filt.fastq
+else
+  echo $ACC " is not in the directory"
+fi
+
+scontrol show job $SLURM_JOB_ID     ### write job information to output file
+
+
